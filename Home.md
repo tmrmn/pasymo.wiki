@@ -1,6 +1,6 @@
 # PaSyMo
 
-[Survey-Tool](/survey.md) on how to gather different sorts of knowledge: expert and rather tacit knowledge (geo-data, planning data, game, assumptions, perceptions) -->  Survey tool
+[Survey-Tool](./survey) on how to gather different sorts of knowledge: expert and rather tacit knowledge (geo-data, planning data, game, assumptions, perceptions) -->  Survey tool
 
 Modeling with [Low-Res](/low-res/)  data, using districts stats + survey data + how to distribute accumulated district data to households? pareto distribution + election data, Programming, brief description of two exemplary models (Eberswalde GameIT, Eberswalde Mietmodel) Link to GitHub pages, picture
 
